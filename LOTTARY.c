@@ -21,12 +21,12 @@ int main() {
             }
         }
         for (j = 0; j < 5; j++) {
-            if (aposta[i] == chave[j]) acertou++;
+           if (aposta[i] == chave[j]) acertou++;
         }
     }
     printf("\nChave: ");
     for (i = 0; i < 5; i++) printf("%d ", chave[i]);
     printf("\nAcertou: %d\n", acertou);
-    if (acertou == 5) printf("bravo.... ganhou 1 MILHÃO de bitcoins YAYAYAYAYAYYAY\n");
+    if (acertou == 5) printf("bravo.... ganhou 1 MILHÃƒO de bitcoins YAYAYAYAYAYYAY\n");
     return 0;
 }
