@@ -13,7 +13,7 @@ int main(void)
     printf("Diz o comprimento da altura : ");
     scanf_s("%d", &h);
 
-    area = (float)(b * h)+ (b * h);
+    area = (float)(b * h);
     printf("A area do retangulo = %.2f\n", area);
 
     perimetro = (float)(b + h+b+h);
