@@ -14,9 +14,9 @@ int main(void)
     printf("escreve os litos gastos");
     scanf_s("%d", &litros);
     valor = litros * 100 / (kmf - kmi);
-    printf("o seu carro gastou %.1f litros"), valor;
+    printf("o seu carro gastou %.1f litros", valor);
     if (valor > 5) {
-        printf("és rico");
+        printf("Ã©s rico");
     }
     else {
         printf("Escolheste bem este toyota");
