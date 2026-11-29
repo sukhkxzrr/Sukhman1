@@ -13,6 +13,6 @@ int main(void)
         i = i + 1;
     } while (soma <= 1000);
     media = soma / i;
-    printf("a soma dos numeros que escreveu e %.0f e escreveu %i numeros", media, i);
+    printf("a soma dos numeros que escreveu e %i e a media e %.2f e escreveu %i numeros", soma, media, i);
     return 0;
 }
