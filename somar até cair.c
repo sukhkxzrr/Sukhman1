@@ -11,7 +11,7 @@ int main(void)
         scanf_s("%d", &n);
         soma = n + soma;
         i = i + 1;
-    } while (soma < 1000);
+    } while (soma <= 1000);
     media = soma / i;
     printf("a soma dos numeros que escreveu e %.0f e escreveu %i numeros", media, i);
     return 0;
